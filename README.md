@@ -1,9 +1,9 @@
 # EasyMetagenome - A user-friendly and flexible pipeline for shotgun metagenomic analysis in microbiome research
 # 易宏基因组——简单易用的宏基因组分析流程
 
-Version(版本)：v1.26
+Version(版本)：v1.27
 
-Update(更新)：2026/11/5
+Update(更新)：2026/12/5
 
 If used this project, please cited (使用此项目，请引用下文):
 
@@ -349,4 +349,4 @@ Used in the terminal command line or RStudio's terminal environment. You can dis
 If used this project, please cited (使用此项目，请引用下文):
 Bai, Defeng, **Tong Chen**, ..., Yong‐Xin Liu**. 2025. “EasyMetagenome: A User‐Friendly and Flexible Pipeline for Shotgun Metagenomic Analysis in Microbiome Research.” **iMeta** 4: e70001. <https://doi.org/10.1002/imt2.70001>(Highly Cited)
 
-Copyright 2016-2026 Yong-Xin Liu <liuyongxin@caas.cn>, Tong Chen <chent@nrc.ac.cn>
+Copyright 2017-2027 Yong-Xin Liu <liuyongxin@caas.cn>, Tong Chen <chent@nrc.ac.cn>
